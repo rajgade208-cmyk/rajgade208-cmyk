@@ -1,3 +1,10 @@
+<p align="center">
+  <img src="./rajesh_gadhe_github_banner.jpg"
+       width="100%"
+       alt="Rajesh Gadhe Developer Banner">
+</p>
+
+<br>
 \<div align="center">
 
 # 👋 Hi, I'm Rajesh Gadhe
